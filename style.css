@@ -1,0 +1,107 @@
+:root {
+  --ink: #1e1d1a;
+  --paper: #fbfaf6;
+  --cream: #efeade;
+  --orange: #dc5b27;
+  --green: #316553;
+  --rule: #d6d0c4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: .75rem;
+  letter-spacing: .08em;
+}
+
+.site-header p { margin: 0; color: #666157; }
+.publication { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+.story-intro {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 5.5rem 1.5rem 3.5rem;
+}
+
+.kicker, .section-label, .callout-label {
+  color: var(--orange);
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+h1, h2, h3 { font-family: "Libre Baskerville", Georgia, serif; line-height: 1.18; }
+h1 { max-width: 780px; margin: .8rem 0 1.2rem; font-size: clamp(2.45rem, 6vw, 5.2rem); letter-spacing: -.04em; }
+h2 { margin: 3.5rem 0 1rem; font-size: clamp(1.55rem, 3vw, 2.2rem); }
+h3 { margin: 0; font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
+.dek { max-width: 680px; margin: 0; font-family: "Libre Baskerville", Georgia, serif; font-size: 1.18rem; line-height: 1.65; }
+.byline { margin-top: 1.5rem; font-size: .85rem; }
+.byline span { color: var(--orange); padding: 0 .35rem; }
+
+.hero-visual {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  height: min(48vw, 520px);
+  min-height: 330px;
+  margin: 0 auto 4rem;
+  background: var(--green);
+}
+
+.hero-copy { z-index: 2; padding: clamp(1.5rem, 4vw, 4rem); color: white; }
+.hero-copy p { margin: 0; font-family: "Libre Baskerville", Georgia, serif; font-size: clamp(1.8rem, 5vw, 4.7rem); font-weight: 700; line-height: 1; }
+.hero-copy span { display: inline-block; margin-top: 1rem; color: #d8e4dd; font-size: .75rem; font-weight: 700; letter-spacing: .14em; }
+.plate { position: absolute; right: 10%; top: 12%; width: clamp(210px, 35vw, 410px); aspect-ratio: 1; border: clamp(18px, 3vw, 36px) solid #f5f1e6; border-radius: 50%; box-shadow: inset 0 0 0 clamp(7px, 1vw, 13px) #d0c8b9; }
+.fork { position: absolute; right: 5%; top: 13%; width: 12px; height: 70%; background: #f5f1e6; border-radius: 10px; transform: rotate(16deg); }
+.fork::before { content: ""; position: absolute; left: -11px; top: -4px; width: 34px; height: 95px; border-radius: 12px 12px 2px 2px; background: repeating-linear-gradient(90deg, #f5f1e6 0 5px, transparent 5px 9px); }
+.check { position: absolute; right: 24%; top: 37%; display: grid; place-items: center; width: clamp(54px, 8vw, 94px); aspect-ratio: 1; border-radius: 50%; color: white; background: var(--orange); font-size: clamp(2rem, 5vw, 4rem); font-weight: 700; }
+
+.story-content { max-width: 700px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+.story-content p { font-size: 1.05rem; }
+.intro-text { font-family: "Libre Baskerville", Georgia, serif; font-size: 1.25rem !important; line-height: 1.75; }
+
+.callout { margin: 2.6rem -1.5rem; padding: 1.6rem; border-top: 5px solid var(--orange); background: var(--cream); }
+.callout p { margin: .4rem 0; }
+
+.chart-placeholder { margin: 2rem -3rem 2.5rem; padding: 2.2rem; min-height: 320px; border: 2px dashed #b7ae9e; background: linear-gradient(135deg, #f2eee5 25%, #fbfaf6 25%, #fbfaf6 50%, #f2eee5 50%, #f2eee5 75%, #fbfaf6 75%); background-size: 28px 28px; }
+.chart-placeholder h3 { max-width: 550px; }
+.chart-placeholder p { margin-bottom: 0; color: #625d54; }
+.chart-number { color: var(--orange) !important; font-size: .8rem !important; font-weight: 700; letter-spacing: .15em; }
+.chart-placeholder--map { min-height: 390px; background: linear-gradient(135deg, #e8eee9 25%, #f7faf7 25%, #f7faf7 50%, #e8eee9 50%, #e8eee9 75%, #f7faf7 75%); background-size: 28px 28px; }
+
+.source-section { margin-top: 4.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+blockquote { margin: 1.5rem 0 .5rem; color: var(--green); font-family: "Libre Baskerville", Georgia, serif; font-size: clamp(1.3rem, 2.6vw, 1.85rem); line-height: 1.55; }
+.quote-source { margin-top: 0; font-size: .9rem !important; font-weight: 700; }
+.methodology { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: #514d45; }
+.methodology h2 { margin-top: 0; }
+
+footer { padding: 1.5rem; color: #625d54; background: var(--cream); text-align: center; font-size: .8rem; }
+footer p { margin: 0; }
+
+@media (max-width: 650px) {
+  .site-header { padding: 1rem; }
+  .site-header p { display: none; }
+  .story-intro { padding: 3.3rem 1.25rem 2.3rem; }
+  .hero-visual { margin-bottom: 2.5rem; }
+  .story-content { padding: 0 1.25rem 3.5rem; }
+  .chart-placeholder { margin: 2rem 0; padding: 1.5rem; }
+  .plate { right: -11%; top: 20%; }
+  .fork { right: 8%; }
+  .check { right: 26%; top: 41%; }
+}
