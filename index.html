@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
@@ -27,7 +27,7 @@
         <p class="kicker">DATA STORY &bull; ONONDAGA COUNTY</p>
         <h1>What restaurant inspections reveal about food safety in Onondaga County</h1>
         <p class="dek">
-          TEXT HERE
+          Food-safety inspections give diners a look the conditions of restaurants, but they do not tell the full story of what happens in a kitchen every day. An analysis of Onondaga County inspection data shows that most food-service establishments had no critical violations on their latest inspection, though hundreds of establishments did.
         </p>
         <p class="byline">By Gabriela Guadalupe <span>&bull;</span> December 2026</p>
       </section>
@@ -44,39 +44,25 @@
 
       <article class="story-content">
         <p class="intro-text">
-          TEXT HERE
+          This project analyzes the most recent inspection record for 1,932 food-service establishments in Onondaga County. The data comes from the New York State Department of Health through Health Data NY and includes each facility’s location, inspection date, critical and noncritical violation counts and inspection notes.
+
+Because this data uses each establishment’s most recently available inspection, it should not be read as a full history of a restaurant or showing its current conditions. An inspection only shows what an inspector found during one visit.
         </p>
-
-        <p>
-          TEXT HERE
-        </p>
-
-        <aside class="callout">
-          <p class="callout-label">WHAT THE DATA COVERS</p>
-          <p>
-           TEXT HERE
-          </p>
-        </aside>
-
-        <h2>Which food-safety issues show up most often?</h2>
-        <p>
-          TEXT HERE
-        </p>
-
-      
-          <p class="chart-number">01</p>
-          <h3>How many restaurants have critical violations?</h3>
     
           <iframe title="Most Onondaga County food-service establishments had no critical violations on their latest inspection" aria-label="Donut Chart" id="datawrapper-chart-zZOvd" src="https://datawrapper.dwcdn.net/zZOvd/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="583" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
         </section>
 
         <p>
-          TEXT HERE
+     Of the 1,932 establishments in the dataset, 1,551, about 80%, had no critical violations documented during their latest inspection. The remaining 381 establishments, or about 20%, had one or more critical violations.
+
+That means a majority of establishments in the county had no critical violations in their most recent report. Still, the records show that critical violations are not rare. The count alone also cannot explain the seriousness of a specific issue, whether it was corrected quickly or whether the same issue appeared repeatedly.
         </p>
 
         <h2>Where do inspectors find these issues?</h2>
         <p>
-        TEXT HERE
+ The map shows that the average number of critical violations differed across Onondaga County cities. To avoid drawing conclusions from only a few inspections, cities with fewer than 10 establishments were excluded from the comparison.
+
+Cicero and North Syracuse had the highest averages in the analysis, with about 0.53 critical violations per establishment. Brewerton and Elbridge each averaged about 0.44. Syracuse, which had the largest number of establishments in the dataset at 973, averaged 0.23 critical violations per establishment.
         </p>
 
         <iframe src="https://uploads.knightlab.com/storymapjs/cf14c5fe5a071466a53edd7f43bc5293/food-safety-findings-across-onondaga-county/index.html" frameborder="0" width="100%" height="800" style="display: block; margin-bottom: 4rem;"></iframe>
@@ -89,25 +75,28 @@
         </section>
 
         <p>
-          TEXT HERE
+  The differences between cities do not necessarily mean one place is safer or less safe than another. A city’s average can be affected by its number and type of food-service establishments, as well as when inspections occurred. Marcellus averaged 0.04 critical violations per establishment, while Fayetteville and Solvay each averaged about 0.07.
+
+These numbers are most useful as a starting point for questions, not as a ranking of communities or individual restaurants.
         </p>
 
         <section class="source-section">
           <p class="section-label">REPORTING</p>
-          <h2>What an expert says about the findings</h2>
+          <h2>What an expert says about restaurant inspections</h2>
           <blockquote>
-       TEXT HERE
+            <p>For restaurant owner Zhamyr “Sammy” Cueva, food safety starts way before an inspector walks into the building. Cueva, a Syracuse University alumnus and co-owner of several New York City restaurants, including Blend on the Water, said food safety is constant that runs throughout the day.</p>
+            <p>“Food safety happens throughout the day, not just when the health inspector arrives,” Cueva said.</p>
+            <p>He said his restaurants emphasize handwashing, preventing cross-contamination, properly storing and labeling food, checking cooking temperatures and sending sick employees home. Managers review food-safety expectations with staff, and new managers are required to earn food-protection certification.</p>
+            <p>Cueva said readers should be careful not to assume every violation means the same thing. A violation could reflect a temporary equipment issue or a mistake by a new employee during a busy shift. At the same time, he said an inspection report cannot guarantee that safe practices are followed every day.</p>
+            <p>“The inspection report provides only a snapshot at the time of the inspection,” Cueva said. “The inspection cannot guarantee that every employee follows food-safety procedures all the time.”</p>
           </blockquote>
-          <p class="quote-source">— Source name, title</p>
-          <p>
-            TEXT HERE
-          </p>
+          <p class="quote-source">— Zhamyr "Sammy" Cueva, Restaurant Owner</p>
         </section>
 
         <section class="methodology">
-          <h2>How we analyzed the data</h2>
+          <h2>How the data was analyzed</h2>
           <p>
-           TEXT HERE
+        I used New York State Department of Health food-service establishment inspection data for Onondaga County. I counted the number of establishments with zero critical violations and the number with one or more critical violations on their latest inspection. I also grouped establishments by city and calculated the average number of critical violations. Cities with fewer than 10 establishments were excluded from the city comparison.
           </p>
           <p>
             <strong>Source:</strong> New York State Department of Health, Food Service
@@ -123,3 +112,4 @@
     </footer>
   </body>
 </html>
+
