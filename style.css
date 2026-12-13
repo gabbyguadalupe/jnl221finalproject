@@ -86,7 +86,7 @@ h3 { margin: 0; font-size: clamp(1.35rem, 2.5vw, 1.8rem); }
 .chart-placeholder--map { min-height: 390px; background: linear-gradient(135deg, #e8eee9 25%, #f7faf7 25%, #f7faf7 50%, #e8eee9 50%, #e8eee9 75%, #f7faf7 75%); background-size: 28px 28px; }
 
 .source-section { margin-top: 4.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
-blockquote { margin: 1.5rem 0 .5rem; color: var(--green); font-family: "Libre Baskerville", Georgia, serif; font-size: clamp(1.3rem, 2.6vw, 1.85rem); line-height: 1.55; }
+blockquote { margin: 1.5rem 0 .5rem; color: var(--ink); font-family: "DM Sans", Arial, sans-serif; font-size: 1.05rem; line-height: 1.6; }
 .quote-source { margin-top: 0; font-size: .9rem !important; font-weight: 700; }
 .methodology { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: #514d45; }
 .methodology h2 { margin-top: 0; }
@@ -105,3 +105,4 @@ footer p { margin: 0; }
   .fork { right: 8%; }
   .check { right: 26%; top: 41%; }
 }
+
